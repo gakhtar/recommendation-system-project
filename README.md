@@ -42,9 +42,7 @@ python main.py --title "Matrix" --top 5
 
 ## GitHub repository
 
-Replace this line after upload:
-
-`https://github.com/YOUR-USERNAME/recommendation-system-project`
+https://github.com/gakhtar/recommendation-system-project.git
 
 ## Academic credit
 
